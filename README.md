@@ -98,7 +98,7 @@
 </p>  -->
 📫 Reach me via: <a href="mailto:hoangduythinh.work@gmail.com">hoangduythinh.work@gmail.com</a>.
 
-<h3 align="left">🔥 My stats</h3>
+<!-- <h3 align="left">🔥 My stats</h3>
 
 <div align="center">
   <picture>
@@ -123,4 +123,4 @@
     />
     <img src="https://github-readme-streak-stats-nivx18818.vercel.app?user=mrthinh307" height="150" alt="streak graph" />
   </picture>
-</div>
+</div> -->
