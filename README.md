@@ -13,7 +13,7 @@
 <h2 align="left">🙋‍♂️ Glad to see you here!</h2>
 
 <p align="left">
-  I'm currently an Information Technology student at <strong>University of Engineering and Technology – Vietnam National University, Hanoi</strong>. 
+  I'm currently an Information Technology student at <strong>University of Engineering and Technology – Vietnam National University, Hanoi</strong>.
 </p>
 
 <p>More about me:</p>
@@ -70,57 +70,34 @@
 
 <div align="center">
   <picture>
-    <source
-      srcset="https://github-readme-stats-nivx.vercel.app/api?username=mrthinh307&hide_title=true&rank_icon=github&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=true&order=1"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://github-readme-stats-nivx.vercel.app/api?username=nivx18818&hide_title=true&rank_icon=github&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&locale=en&order=1"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img src="https://github-readme-stats-nivx.vercel.app/api?username=mrthinh307" height="150" alt="stats graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/stats.svg" />
+    <img src="./profile/stats.svg" height="150" alt="GitHub stats for mrthinh307" />
   </picture>
   <picture>
-    <source
-      srcset="https://github-readme-streak-stats-nivx.vercel.app?user=mrthinh307&locale=en&theme=dracula&hide_border=true&order=3"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://github-readme-streak-stats-nivx.vercel.app?user=mrthinh307&locale=en&order=3"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img src="https://github-readme-streak-stats-nivx18818.vercel.app?user=mrthinh307" height="150" alt="streak graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/streak.svg" />
+    <img src="./profile/streak.svg" height="150" alt="GitHub contribution streak for mrthinh307" />
   </picture>
 </div>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&customColorList=2&section=footer" width="100%" alt="" />
 </p>  -->
+
 📫 Reach me via: <a href="mailto:hoangduythinh.work@gmail.com">hoangduythinh.work@gmail.com</a>.
 
-<!-- <h3 align="left">🔥 My stats</h3>
+<h3 align="left">🔥 My stats</h3>
 
 <div align="center">
   <picture>
-    <source
-      srcset="https://github-readme-stats-nivx.vercel.app/api?username=mrthinh307&hide_title=true&rank_icon=github&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=true&order=1"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://github-readme-stats-nivx.vercel.app/api?username=nivx18818&hide_title=true&rank_icon=github&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&locale=en&order=1"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img src="https://github-readme-stats-nivx.vercel.app/api?username=mrthinh307" height="150" alt="stats graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/stats.svg" />
+    <img src="./profile/stats.svg" height="150" alt="GitHub stats for mrthinh307" />
   </picture>
   <picture>
-    <source
-      srcset="https://github-readme-streak-stats-nivx.vercel.app?user=mrthinh307&locale=en&theme=dracula&hide_border=true&order=3"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://github-readme-streak-stats-nivx.vercel.app?user=mrthinh307&locale=en&order=3"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img src="https://github-readme-streak-stats-nivx18818.vercel.app?user=mrthinh307" height="150" alt="streak graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/streak.svg" />
+    <img src="./profile/streak.svg" height="150" alt="GitHub contribution streak for mrthinh307" />
   </picture>
-</div> -->
+</div>

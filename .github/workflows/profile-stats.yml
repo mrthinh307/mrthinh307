@@ -1,0 +1,63 @@
+name: Refresh GitHub profile stats
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/profile-stats.yml
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+
+concurrency: profile-stats-${{ github.ref }}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Generate light stats card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&hide_title=true&rank_icon=github&show_icons=true&include_all_commits=true
+          path: profile/stats.svg
+          core_version: '' # Use the renderer bundled with this release.
+          fail_on_error: 'true'
+
+      - name: Generate dark stats card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&hide_title=true&rank_icon=github&show_icons=true&include_all_commits=true&theme=dracula&hide_border=true
+          path: profile/stats-dark.svg
+          core_version: ''
+          fail_on_error: 'true'
+
+      - name: Generate light streak card
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
+        with:
+          options: user=${{ github.repository_owner }}
+          path: profile/streak.svg
+
+      - name: Generate dark streak card
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
+        with:
+          options: user=${{ github.repository_owner }}&theme=dracula&hide_border=true
+          path: profile/streak-dark.svg
+
+      - name: Publish refreshed cards
+        run: |
+          git add -- profile/stats.svg profile/stats-dark.svg profile/streak.svg profile/streak-dark.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update GitHub profile stats'
+          git push
